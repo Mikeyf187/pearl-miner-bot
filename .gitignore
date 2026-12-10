@@ -1,0 +1,8 @@
+# your settings, keys and the bot's memory never go on GitHub
+config.json
+memory/
+logs/
+miner/
+__pycache__/
+loop/
+graft/
